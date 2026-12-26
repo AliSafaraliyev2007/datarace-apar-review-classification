@@ -1,6 +1,6 @@
 # Apar – İstifadəçi Rəylərinin Təsnifatı (DataRace.ai)
 
-DataRace.ai platformasında keçirilən **Apar – İstifadəçi Rəylərinin Təsnifatı** (634 iştirakçı) yarışması üçün hazırladığım Machine Learning həlli. Yarışma qaydalarına uyğun olaraq dataset (`.csv`) repozitoriyaya əlavə edilməyib, yalnız təmizlənmiş kod (`prototype_2.ipynb`) yerləşdirilib.
+DataRace.ai platformasında keçirilən **Apar – İstifadəçi Rəylərinin Təsnifatı** (634 iştirakçı) yarışması üçün hazırladığım Machine Learning həlli. Yarışma qaydalarına uyğun olaraq dataset (`.csv`) repozitoriyaya əlavə edilməyib, yalnız təmizlənmiş kod (`prototype.ipynb`) yerləşdirilib.
 
 ## Nəticə
 - **İctimai Xal (Public Score):** `0.90126`
