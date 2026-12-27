@@ -21,3 +21,16 @@ DataRace.ai platformasında keçirilən **Apar – İstifadəçi Rəylərinin T�
 - Python
 - `scikit-learn` (`TfidfVectorizer`, `FeatureUnion`, `LinearSVC`, `CalibratedClassifierCV`, `LogisticRegression`)
 - `pandas`, `numpy`, `re`
+
+## Data və Qaydalara Uyğunluq
+Yarışma dataseti **Apar**-a məxsusdur və DataRace.ai qaydalarına uyğun olaraq bu repozitoriyada paylaşılmır (`.csv` faylları yüklənməyib).
+
+- **Data leakage:** Test seti heç bir təlim və ya vektorlaşdırma mərhələsində istifadə olunmayıb.
+- **Texniki məhdudiyyətlər:** Yekun model tamamilə CPU-da işləyir, yüngül RAM istifadəsinə malikdir və yarışmanın parametr/resurs limitləri daxilindədir.
+- **Təkrarolunanlıq:** Eksperimentlər `prototype.ipynb` faylında qeyd olunub; kodu işə salmaq üçün orijinal `train.csv` və `test.csv` faylları lazımdır.
+
+## İşə salma (Quickstart)
+```bash
+pip install scikit-learn pandas numpy jupyter
+jupyter notebook prototype.ipynb
+```
