@@ -34,3 +34,5 @@ Yarışma dataseti **Apar**-a məxsusdur və DataRace.ai qaydalarına uyğun ola
 pip install scikit-learn pandas numpy jupyter
 jupyter notebook prototype.ipynb
 ```
+## Lisenziya
+Bu repozitoriyadakı kod [MIT License](LICENSE) ilə paylaşılır.
